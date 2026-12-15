@@ -22,6 +22,6 @@
 
 ## Registro de cambios hacia la integración
 - **Bloque 1 (subido al integrado):** `src/comun/{Transfer,IntList,CsvIO}.java` y `src/a_ledger/{ChainedHashMap,ExactNeighborhoods}.java`.
-- **Bloque 2 (pendiente):** `AccountOrder.java`, `TransferIds.java`, `TransferLedger.java`, `TransferWindow.java`.
+- **Bloque 2 (subido al integrado):** `AccountOrder.java` (`6c2bff86f`), `TransferLedger.java` (`c371c7584`), `TransferIds.java` (`a084422e9`), `TransferWindow.java` (`b8b3e6e23`).
 - **Bloque 3 (pendiente):** `Generator.java`, `IbmImporter.java`.
 - *(Los SHA finales personal e integrado se registran en Moodle al cierre de la entrega, sin incluirlos dentro del propio commit que identifican).*
